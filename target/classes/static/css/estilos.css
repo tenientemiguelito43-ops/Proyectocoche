@@ -1,0 +1,326 @@
+
+/* CONFIGURACION GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #101116;
+    color: white;
+}
+
+/* BANNER PRINCIPAL */
+
+.banner {
+    height: 550px;
+    background:
+        linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.75)),
+        url("https://images.unsplash.com/photo-1503376780353-7e6692767b70")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.banner-contenido {
+    animation: aparecer 1.5s ease;
+}
+
+.banner h1 {
+    font-size: 75px;
+    letter-spacing: 8px;
+    color: #ff3131;
+    text-shadow: 0 0 20px red;
+}
+
+.banner h2 {
+    font-size: 30px;
+    margin: 15px;
+}
+
+.banner p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+/* BOTON */
+
+.boton {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #ff3030;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: .4s;
+}
+
+.boton:hover {
+    background: white;
+    color: #ff3030;
+    transform: scale(1.1);
+    box-shadow: 0 0 25px red;
+}
+
+/* MENU */
+
+.menu {
+    background: #080808;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(255,0,0,.2);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff3030;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.menu ul a:hover {
+    color: #ff3030;
+    text-shadow: 0 0 10px red;
+}
+
+/* PRESENTACION */
+
+.presentacion {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.presentacion h2,
+.productos h2,
+.nosotros h2 {
+    font-size: 35px;
+    color: #ff3030;
+    margin-bottom: 20px;
+}
+
+.presentacion p {
+    color: #ccc;
+    font-size: 18px;
+}
+
+/* PRODUCTOS */
+
+.productos {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.subtitulo {
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+/* GALERIA DE 19 COCHES */
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* TARJETAS */
+
+.tarjeta {
+    background: #1c1c24;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #333;
+    transition: all .4s ease;
+    animation: aparecer 1s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-12px) scale(1.03);
+    border-color: #ff3030;
+    box-shadow: 0 10px 30px rgba(255,0,0,.35);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    transition: transform .6s;
+}
+
+.tarjeta:hover img {
+    transform: scale(1.12);
+}
+
+.descripcion {
+    padding: 20px;
+}
+
+.descripcion h3 {
+    color: #ff4545;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.descripcion p {
+    color: #ccc;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+/* NOSOTROS */
+
+.nosotros {
+    background: #191920;
+    text-align: center;
+    padding: 70px 15%;
+}
+
+.nosotros p {
+    color: #ccc;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background: #050505;
+    padding: 50px 20px 20px;
+    text-align: center;
+    border-top: 2px solid #ff3030;
+}
+
+footer h2 {
+    color: #ff3030;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #aaa;
+}
+
+.redes {
+    margin: 30px 0;
+}
+
+.redes a {
+    display: inline-flex;
+    width: 48px;
+    height: 48px;
+    justify-content: center;
+    align-items: center;
+    margin: 8px;
+    background: #202027;
+    color: white;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+    transition: .4s;
+}
+
+.redes a:hover {
+    background: #ff3030;
+    color: white;
+    transform: translateY(-8px) rotate(360deg);
+    box-shadow: 0 0 20px red;
+}
+
+.copyright {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+/* ANIMACIONES */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TABLETS */
+
+@media (max-width: 1000px) {
+    .galeria {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* MOVILES */
+
+@media (max-width: 700px) {
+
+    .banner {
+        height: 400px;
+    }
+
+    .banner h1 {
+        font-size: 42px;
+    }
+
+    .banner h2 {
+        font-size: 20px;
+    }
+
+    .menu {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 450px) {
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .banner h1 {
+        font-size: 35px;
+    }
+}
